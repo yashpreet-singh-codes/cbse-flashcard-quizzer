@@ -1,0 +1,216 @@
+
+Chapter 2: Cell: The Building Block of Life
+
+Which organelle is the powerhouse of the cell? | Mitochondria
+Which organelle synthesizes proteins? | Ribosomes
+Which structure controls what enters and leaves the cell? | Membrane
+Which cell organelle contains digestive enzymes? | Lysosomes
+Which plastid carries out photosynthesis? | Chloroplast
+What is the jelly-like fluid inside a cell? | Cytoplasm
+Which structure stores genetic material in eukaryotes? | Nucleus
+Which rigid outer layer surrounds plant cells? | Wall
+What is the structural and functional unit of life? | Cell
+Which organelle packages and modifies proteins? | Golgi
+Which cell type lacks a true nucleus? | Prokaryotic
+What is the movement of water across a semipermeable membrane? | Osmosis
+Which cell division produces gametes? | Meiosis
+Which organelle forms the spindle fibers in animal cells? | Centrosome
+What is the large storage sac in mature plant cells? | Vacuole
+
+Chapter 3: Tissues in Action
+
+Which simple permanent tissue provides mechanical support with lignified walls? | Sclerenchyma
+Which plant tissue transports water? | Xylem
+Which plant tissue transports food? | Phloem
+Which tissue covers body surfaces and lines cavities? | Epithelial
+Which connective tissue connects bone to bone? | Ligament
+Which connective tissue connects muscle to bone? | Tendon
+Which fluid connective tissue transports oxygen? | Blood
+Which muscle tissue is involuntary and found only in the heart? | Cardiac
+Which meristematic tissue increases stem length? | Apical
+Which tissue stores fat in animals? | Adipose
+Which tissue forms the basic structural unit of the nervous system? | Neuron
+Which flexible connective tissue cushions joints? | Cartilage
+Which living plant tissue allows bending without breaking? | Collenchyma
+Which plant tissue is responsible for active cell division? | Meristematic
+Which epithelial tissue absorbs nutrients in the intestine? | Columnar
+
+Chapter 4: Describing Motion Around Us
+
+What is the SI unit of speed? | m/s
+What is the rate of change of velocity? | Acceleration
+What is the shortest distance between initial and final positions? | Displacement
+Which quantity has both magnitude and direction? | Vector
+What is the slope of a position-time graph? | Velocity
+What is the area under a velocity-time graph? | Displacement
+Which motion repeats itself at equal intervals? | Periodic
+What is the SI unit of displacement? | Metre
+Which quantity is always non-negative for a moving object? | Distance
+What is motion in a circle at constant speed called? | Circular
+What is a zero-acceleration state called? | Uniform
+Which device measures distance traveled by a vehicle? | Odometer
+Which device indicates instantaneous vehicle speed? | Speedometer
+What is velocity measured at a single instant? | Instantaneous
+What is the rate of change of distance? | Speed
+
+Chapter 5: Exploring Mixtures and Their Separation
+
+Which mixture has a uniform composition throughout? | Homogeneous
+Which technique separates insoluble solids from liquids? | Filtration
+Which method separates immiscible liquids of different densities? | Decantation
+Which process converts a solid directly into gas? | Sublimation
+Which method separates dyes using different solubilities? | Chromatography
+Which technique separates components based on boiling points? | Distillation
+Which process uses rapid spinning to separate suspended particles? | Centrifugation
+Which method recovers soluble salt from a solution? | Evaporation
+What is the liquid that passes through filter paper? | Filtrate
+Which term describes a mixture with visible boundaries? | Heterogeneous
+Which separation method suits fractional boiling differences? | Fractionation
+Which property makes magnetic separation possible? | Magnetism
+What is the solid left on filter paper? | Residue
+Which colloid scatters a beam of light? | Aerosol
+What is the Tyndall effect associated with? | Colloids
+
+Chapter 6: How Forces Affect Motion
+
+What is the SI unit of force? | Newton
+Which law defines inertia? | First
+Which law relates force to rate of change of momentum? | Second
+Which law describes action-reaction pairs? | Third
+What is the product of mass and velocity? | Momentum
+Which force opposes relative motion between surfaces? | Friction
+Which property resists changes in motion? | Inertia
+Which contact force acts perpendicular to a surface? | Normal
+What is a non-contact pull between masses? | Gravity
+Which type of friction is usually largest? | Static
+Which type of friction is smallest for a given load? | Rolling
+What is the net force on an object at constant velocity? | Zero
+Which unit equals kg·m/s? | Momentum
+Which force keeps a body in circular motion? | Centripetal
+What is the tendency of a system to conserve momentum? | Conservation
+
+Chapter 7: Work, Energy, and Simple Machines
+
+What is the SI unit of work? | Joule
+What is the SI unit of power? | Watt
+What is energy due to motion? | Kinetic
+What is stored energy due to position? | Potential
+Which simple machine is a rigid bar pivoting on a fulcrum? | Lever
+Which simple machine uses a grooved wheel and rope? | Pulley
+Which simple machine is a slanted surface? | Ramp
+Which principle states energy cannot be created or destroyed? | Conservation
+What is the ratio of output force to input force? | Advantage
+What is the work done when force is perpendicular to displacement? | Zero
+Which energy form is associated with stretched springs? | Elastic
+What is the rate of doing work? | Power
+Which unit equals 3.6 × 10⁶ joules? | Kilowatt-hour
+Which simple machine converts rotational motion to linear push? | Screw
+What is the efficiency of an ideal machine? | Unity
+
+Chapter 8: Journey Inside the Atom
+
+Which subatomic particle has a negative charge? | Electron
+Which subatomic particle has no charge? | Neutron
+Which subatomic particle has a positive charge? | Proton
+Who discovered the electron? | Thomson
+Who discovered the atomic nucleus? | Rutherford
+Who discovered the neutron? | Chadwick
+Which model compares electrons to planets around a nucleus? | Planetary
+What is the dense center of an atom called? | Nucleus
+Which shells hold electrons in Bohr's model? | Orbits
+What is the maximum number of electrons in the K shell? | Two
+Which experiment revealed the nuclear core? | Scattering
+What is the charge of a neutron? | Neutral
+Which particle has the smallest mass among nucleons? | Electron
+Which shell comes immediately after the K shell? | L
+What is the overall charge of a neutral atom? | Zero
+
+Chapter 9: Atomic Foundations of Matter
+
+What equals the number of protons in an atom? | Atomic
+What is the sum of protons and neutrons? | Mass
+What are atoms of the same element with different mass numbers? | Isotopes
+What are atoms of different elements with the same mass number? | Isobars
+What is the combining capacity of an element? | Valency
+Which charged atom or group has lost or gained electrons? | Ion
+What is the SI unit for amount of substance? | Mole
+What is the number of particles in one mole called? | Avogadro
+Which bond involves sharing electron pairs? | Covalent
+Which bond forms by electrostatic attraction between ions? | Ionic
+What is the mass of one mole of a substance? | Molar
+Which notation represents a compound's simplest atom ratio? | Formula
+What is a positively charged ion called? | Cation
+What is a negatively charged ion called? | Anion
+Which law states mass is conserved in reactions? | Conservation
+
+Chapter 10: Sound Waves: Characteristics and Applications
+
+What is the SI unit of frequency? | Hertz
+Which wave type requires a material medium? | Mechanical
+What is a sound wave in air classified as? | Longitudinal
+What is the high-pressure region of a sound wave? | Compression
+What is the low-pressure region of a sound wave? | Rarefaction
+Which property determines the pitch of sound? | Frequency
+Which property determines the loudness of sound? | Amplitude
+What is a reflected sound heard distinctly? | Echo
+What is the persistence of sound due to reflections? | Reverberation
+Which sound frequency is above 20 kHz? | Ultrasound
+Which sound frequency is below 20 Hz? | Infrasound
+What is the speed of sound roughly in dry air at room temperature? | 343 m/s
+Which medical imaging method uses ultrasound? | Sonography
+What is the distance between two consecutive compressions? | Wavelength
+Can sound travel through a vacuum? | No
+
+Chapter 11: Reproduction: How Life Continues
+
+Which reproduction involves a single parent? | Asexual
+Which reproduction combines male and female gametes? | Sexual
+What is the fusion of male and female gametes called? | Fertilization
+What is the fertilized egg called? | Zygote
+Which asexual process splits one cell into two? | Fission
+Which process regrows body parts from fragments? | Regeneration
+Which plant structure contains ovules? | Ovary
+Which male gamete fuses with the egg in animals? | Sperm
+Which female gamete fuses with sperm? | Ovum
+Which reproductive organ produces sperms in humans? | Testes
+Which reproductive organ produces eggs in humans? | Ovaries
+Which hormone triggers puberty changes in males? | Testosterone
+Which hormone regulates female reproductive cycles? | Estrogen
+Which structure nourishes the fetus in placental mammals? | Placenta
+Which method prevents pregnancy by blocking gametes? | Contraception
+
+Chapter 12: Patterns in Life: Diversity and Classification
+
+Which science studies naming and classifying organisms? | Taxonomy
+Which naming system uses genus and species? | Binomial
+Which kingdom includes multicellular photosynthetic organisms? | Plantae
+Which kingdom includes heterotrophic organisms with chitin walls? | Fungi
+Which kingdom consists of multicellular animals? | Animalia
+Which phylum contains animals with a notochord? | Chordata
+Which vertebrate group has feathers? | Birds
+Which vertebrate group has mammary glands? | Mammals
+Which vascular plant tissue carries water? | Xylem
+Which plants produce seeds inside fruits? | Angiosperms
+Which plants produce naked seeds without fruits? | Gymnosperms
+Which invertebrate phylum has jointed legs? | Arthropoda
+Which invertebrate phylum has soft bodies, often shelled? | Mollusca
+Which rank sits directly above family? | Order
+Which rank sits directly above species? | Genus
+
+Chapter 13: Earth as a System: Energy, Matter, and Life
+
+Which sphere includes all living organisms? | Biosphere
+Which sphere consists of Earth's solid crust and mantle? | Geosphere
+Which sphere encompasses oceans, lakes, and rivers? | Hydrosphere
+Which sphere represents frozen water on Earth? | Cryosphere
+Which sphere is the envelope of gases around Earth? | Atmosphere
+What is the primary external energy source for Earth's climate? | Sun
+Which cycle moves water through evaporation and precipitation? | Hydrologic
+Which cycle exchanges carbon among air, life, and rocks? | Carbon
+Which atmospheric gas makes up about 78% by volume? | Nitrogen
+Which greenhouse gas traps infrared heat most abundantly? | Carbon-dioxide
+Which layer of the atmosphere contains the ozone shield? | Stratosphere
+Which winds blow due to Earth's rotation and uneven heating? | Trade
+Which process releases carbon dioxide from living cells? | Respiration
+Which process fixes atmospheric nitrogen into usable compounds? | Fixation
+Which phenomenon warms the planet via trapped radiation? | Greenhouse
