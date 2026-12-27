@@ -2,44 +2,77 @@ import random
 
 def load_cards(filename):
     cards = []
+    current_part = ""
+    current_chapter = "General"
     with open(filename, "r", encoding="utf-8") as file:
         for line in file:
-            if "|" in line:
-                q, a = line.strip().split("|", 1)
-                cards.append((q.strip(), a.strip()))
+            clean_line = line.strip()
+            if not clean_line:
+                continue
+            if "|" in clean_line:
+                q, a = clean_line.lstrip("• ").split("|", 1)
+                topic = f"{current_part} - {current_chapter}" if current_part else current_chapter
+                cards.append((topic, q.strip(), a.strip()))
+            elif clean_line.lower().startswith("part "):
+                current_part = clean_line
+            else:
+                current_chapter = clean_line
     return cards
 
 def is_correct(user_ans, correct_ans):
-    # Clean spaces, hyphens, and capitalization
     u = user_ans.lower().replace("-", " ").strip()
     if not u:
         return False
-
-    # Support multiple valid answers separated by '/'
     valid_options = [opt.lower().replace("-", " ").strip() for opt in correct_ans.split("/")]
-
     for c in valid_options:
         if u == c or (c in u) or (u in c and len(u) >= 4):
             return True
     return False
 
 def run_quiz(cards, limit=15):
+    if not cards:
+        print("No matching questions found! Check your filter name.")
+        return
+
     random.shuffle(cards)
     quiz_deck = cards[:limit]
     score = 0
+    missed = []
 
-    print(f"\n--- Class 9 Science Revision Quiz ({len(quiz_deck)} Questions) ---")
+    print(f"\n--- Revision Quiz ({len(quiz_deck)} Questions) ---")
 
-    for i, (q, a) in enumerate(quiz_deck, start=1):
-        user_ans = input(f"\nQ{i}: {q}\nYour Answer: ").strip()
+    for i, (topic, q, a) in enumerate(quiz_deck, start=1):
+        user_ans = input(f"\nQ{i} [{topic}]:\n{q}\nYour Answer: ").strip()
         if is_correct(user_ans, a):
             print("Correct!")
             score += 1
         else:
             print(f"Incorrect. Correct answer: {a}")
+            missed.append((topic, q, a))
 
-    print(f"\nFinal Score: {score}/{len(quiz_deck)}")
+    print(f"\nFirst Round Score: {score}/{len(quiz_deck)}")
+
+    if missed:
+        retry = input(f"\nYou missed {len(missed)} card(s). Review them now? (y/n): ").strip().lower()
+        if retry == "y":
+            print("\n--- Missed Cards Review Round ---")
+            recovered = 0
+            for i, (topic, q, a) in enumerate(missed, start=1):
+                user_ans = input(f"\nReview Q{i} [{topic}]:\n{q}\nYour Answer: ").strip()
+                if is_correct(user_ans, a):
+                    print("Got it right this time!")
+                    recovered += 1
+                else:
+                    print(f"Still incorrect. Correct answer: {a}")
+            print(f"\nReview Complete! You recovered {recovered}/{len(missed)} missed cards.")
 
 if __name__ == "__main__":
-    deck = load_cards("cards.txt")
+    print("--- CBSE Class 9 Revision Engine ---")
+    subj = input("Choose Subject:\n1. Science\n2. Social Science (SST)\nEnter 1 or 2: ").strip()
+    filename = "science.txt" if subj == "1" else "sst.txt"
+
+    deck = load_cards(filename)
+    filter_text = input("Type a filter (e.g., 'Chapter 6', 'Part 1', or press Enter for ALL): ").strip().lower()
+    if filter_text:
+        deck = [card for card in deck if filter_text in card[0].lower()]
     run_quiz(deck)
