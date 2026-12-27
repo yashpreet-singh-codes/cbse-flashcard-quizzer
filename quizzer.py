@@ -66,13 +66,35 @@ def run_quiz(cards, limit=15):
                     print(f"Still incorrect. Correct answer: {a}")
             print(f"\nReview Complete! You recovered {recovered}/{len(missed)} missed cards.")
 
+def add_card(filename):
+    if filename == "sst.txt":
+        part = input("Enter Part (e.g., Part 1 or Part 2): ").strip()
+        chapter = input("Enter Chapter (e.g., Chapter 2: Shaping of the Earth's Surface): ").strip()
+        header = f"\n\n{part}\n\n{chapter}"
+    else:
+        chapter = input("Enter Chapter (e.g., Chapter 4: Describing Motion Around Us): ").strip()
+        header = f"\n\n{chapter}"
+
+    q = input("Enter the new question: ").strip()
+    a = input("Enter the correct answer: ").strip()
+
+    with open(filename, "a", encoding="utf-8") as file:
+        file.write(f"{header}\n{q} | {a}")
+    print(f"\nFlashcard saved successfully to {filename}!")
+
 if __name__ == "__main__":
     print("--- CBSE Class 9 Revision Engine ---")
     subj = input("Choose Subject:\n1. Science\n2. Social Science (SST)\nEnter 1 or 2: ").strip()
     filename = "science.txt" if subj == "1" else "sst.txt"
 
-    deck = load_cards(filename)
-    filter_text = input("Type a filter (e.g., 'Chapter 6', 'Part 1', or press Enter for ALL): ").strip().lower()
-    if filter_text:
-        deck = [card for card in deck if filter_text in card[0].lower()]
-    run_quiz(deck)
+    action = input("\n1. Start Quiz\n2. Add New Flashcard\nEnter 1 or 2: ").strip()
+    if action == "1":
+        deck = load_cards(filename)
+        filter_text = input("Type a filter (e.g., 'Chapter 6', 'Part 1', or press Enter for ALL): ").strip().lower()
+        if filter_text:
+            deck = [card for card in deck if filter_text in card[0].lower()]
+        run_quiz(deck)
+    elif action == "2":
+        add_card(filename)
+    else:
+        print("Invalid choice. Please run again and enter 1 or 2.")
