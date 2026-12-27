@@ -1,0 +1,258 @@
+
+Part 1
+
+
+Chapter 2: Shaping of the Earth's Surface
+
+• What theory explains large-scale movement of Earth's lithosphere? | Tectonics
+• What inner layer drives mantle convection? | Core
+• What boundary forms when plates move apart? | Divergent
+• What boundary forms when plates collide? | Convergent
+• What boundary involves plates sliding past each other? | Transform
+• What process breaks down rocks in place? | Weathering
+• What process transports weathered material? | Erosion
+• What process lays down eroded sediment? | Deposition
+• What mountain range formed from the Indian-Eurasian collision? | Himalayas
+• What sudden ground shaking releases tectonic stress? | Earthquake
+• What vent releases magma onto Earth's surface? | Volcano
+• What flat-topped elevated landform is formed by uplift or lava? | Plateau
+• What fan-shaped deposit forms at a river mouth? | Delta
+• What U-shaped valley feature is carved by ice? | Glacier
+• What instrument measures seismic waves? | Seismograph
+
+Chapter 3: Atmosphere and Climate
+
+• What gas makes up about 78% of dry air? | Nitrogen
+• What gas is essential for respiration and combustion? | Oxygen
+• What lowest atmospheric layer contains weather? | Troposphere
+• What layer houses the ozone shield? | Stratosphere
+• What term describes long-term regional weather patterns? | Climate
+• What seasonal wind reversal dominates Indian rainfall? | Monsoon
+• What imaginary line marks 0° latitude? | Equator
+• What winds blow from subtropics toward the equator? | Trades
+• What Pacific oscillation alters global rainfall? | ENSO
+• What heat-trapping gas drives recent warming? | CO2
+• What instrument measures atmospheric pressure? | Barometer
+• What instrument measures relative humidity? | Hygrometer
+• What high-altitude wind band steers storm systems? | Jetstream
+• What rain-bearing cloud type is dark and layered? | Nimbostratus
+• What dry leeward side of a mountain range is called? | Rainshadow
+
+Chapter 4: Early Humans and Beginning of Civilisation
+
+• What stone age period relied on chipped flaked tools? | Paleolithic
+• What transition introduced farming and herding? | Neolithic
+• What first metal was widely alloyed with tin? | Bronze
+• What river valley hosted Harappa and Mohenjo-daro? | Indus
+• What urban feature ensured sanitation in Harappan cities? | Drainage
+• What material was commonly used for Indus seals? | Steatite
+• What activity shifted humans from foraging to settlements? | Agriculture
+• What dating method estimates organic remains? | Radiocarbon
+• What term describes study of material remains? | Archaeology
+• What Mesopotamian wedge-shaped script was used in antiquity? | Cuneiform
+• What Egyptian writing system used picture signs? | Hieroglyphics
+• What domesticated animal aided early transport and plowing? | Cattle
+• What craft shaped clay vessels for storage? | Pottery
+• What surplus enabled specialized occupations? | Grain
+• What broad term covers stone-to-metal cultural shifts? | Prehistory
+
+Chapter 5: State and Society up to 1000 CE
+
+• What ancient Indian texts preserve early Vedic hymns? | Vedas
+• What assembly-based republics existed in ancient India? | Mahajanapadas
+• What Mauryan ruler promoted Dhamma after Kalinga? | Ashoka
+• What treatise on statecraft is attributed to Kautilya? | Arthashastra
+• What golden-age dynasty patronized Kalidasa? | Guptas
+• What Varna group traditionally handled warfare and rule? | Kshatriyas
+• What land-grant system expanded in early medieval India? | Samantas
+• What Chinese traveler documented Gupta-era India? | Faxian
+• What trade route linked East Asia with the Mediterranean? | Silkroad
+• What pillar edict medium preserved royal inscriptions? | Stone
+• What tax historically fell on agricultural produce? | Bhaga
+• What guild-like merchant association regulated trade? | Shreni
+• What south Indian dynasty excelled in maritime trade? | Cholas
+• What monastic institution flourished in Bihar? | Nalanda
+• What era notation replaces AD in secular history? | CE
+
+Chapter 6: Democracy
+
+• What system derives political authority from citizens? | Democracy
+• What principle ensures every adult vote carries equal weight? | Equality
+• What document sets core limits on state power? | Constitution
+• What branch of government makes laws? | Legislature
+• What branch enforces laws and runs administration? | Executive
+• What branch interprets laws and protects rights? | Judiciary
+• What system divides power between center and states? | Federalism
+• What guarantees citizens can criticize rulers safely? | Liberty
+• What term describes rule by elected representatives? | Republic
+• What mechanism lets citizens challenge unlawful detention? | Habeas
+• What group aggregates voter demands outside office? | Parties
+• What media role helps keep leaders accountable? | Scrutiny
+• What minority safeguard prevents majority tyranny? | Rights
+• What local tier brings decisions closest to villagers? | Panchayats
+• What transparency tool empowers citizens to question offices? | RTI
+
+Chapter 7: Elections
+
+• What constitutional body conducts Indian elections? | ECI
+• What right grants adult citizens the vote? | Suffrage
+• What system awards the seat to the highest vote-getter? | Plurality
+• What record lists eligible voters in a constituency? | Voters
+• What code restricts government announcements during polls? | MCC
+• What device records votes electronically in India? | EVM
+• What audit trail verifies EVM selections? | VVPAT
+• What territorial unit elects one legislator? | Constituency
+• What set-aside seats support underrepresented groups? | Reserved
+• What pledge keeps individual choices secret? | Ballot
+• What formal declaration precedes contesting a seat? | Nomination
+• What campaign period ends before polling closes? | Silence
+• What legal challenge disputes election conduct? | Petition
+• What contest fills a seat vacated mid-term? | Bypoll
+• What turnout metric measures voter participation? | Polling
+
+Chapter 8: Building Blocks in Economics: The Problem of Choice
+
+• What central issue arises from limited resources and unlimited wants? | Scarcity
+• What is the value of the next-best foregone option? | Opportunity
+• What curve shows maximum output combinations? | PPF
+• What factor of production includes land and minerals? | Natural
+• What factor covers human physical and mental effort? | Labor
+• What factor represents produced tools and machinery? | Capital
+• What agent organizes risk and innovation? | Enterprise
+• What basic question asks which goods to produce? | What
+• What basic question asks who gets final output? | Distribution
+• What concept reflects diminishing extra satisfaction? | Utility
+• What system relies mainly on private prices? | Market
+• What system coordinates via central plans? | Command
+• What economy blends public and private roles? | Mixed
+• What trade-off involves present versus future consumption? | Time
+• What efficiency state prevents reallocating without harming someone? | Pareto
+
+Chapter 9: The Price Puzzle: What Drives the Market
+
+• What schedule shows buyer willingness at varying prices? | Demand
+• What schedule shows seller willingness at varying prices? | Supply
+• What point balances quantity demanded and supplied? | Equilibrium
+• What condition occurs when price sits above equilibrium? | Surplus
+• What condition occurs when price sits below equilibrium? | Shortage
+• What responsiveness measure tracks quantity change to price? | Elasticity
+• What legal price ceiling protects consumers? | Cap
+• What legal price floor supports producers? | Support
+• What spillover affects third parties outside a trade? | Externality
+• What good is non-rival and non-excludable? | Public
+• What market structure has one dominant seller? | Monopoly
+• What structure features few interdependent firms? | Oligopoly
+• What tax shifts supply inward? | Excise
+• What subsidy lowers production cost? | Grant
+• What signal coordinates buyers and sellers without a central planner? | Price
+
+Part 2
+
+
+Chapter 1: Oceans and Life
+
+• What zone covers gently sloping seabed off coasts? | Shelf
+• What flat deep-sea floor spreads beyond slopes? | Abyssal
+• What underwater chain forms along divergent plates? | Ridge
+• What deep narrow depression marks subduction? | Trench
+• What periodic rise and fall responds to gravity? | Tides
+• What continuous flow redistributes ocean heat? | Currents
+• What microscopic drifters anchor marine food webs? | Plankton
+• What coastal ecosystem buffers storms with salt-tolerant roots? | Mangroves
+• What calcareous structures host high reef biodiversity? | Corals
+• What legal zone extends up to 12 nautical miles? | Territorial
+• What zone grants resource rights up to 200 nautical miles? | EEZ
+• What upwelling brings cold nutrient-rich water upward? | Ekman
+• What phenomenon bleaches reefs under heat stress? | Acidification
+• What shipborne threat spreads invasive marine species? | Ballast
+• What treaty framework governs ocean law globally? | UNCLOS
+
+Chapter 2: Life on Earth
+
+• What thin life-supporting sphere links land, water, and air? | Biosphere
+• What community interacts with its physical environment? | Ecosystem
+• What organisms convert sunlight into chemical energy? | Autotrophs
+• What organisms break down dead matter to recycle nutrients? | Decomposers
+• What linear sequence traces energy transfer? | Chain
+• What branching network maps feeding links? | Web
+• What tropical forest type holds the richest species counts? | Rainforest
+• What biome features seasonal drought and scattered trees? | Savanna
+• What biome dominates cold subarctic latitudes? | Taiga
+• What dry biome receives minimal annual rainfall? | Desert
+• What process removes forest cover permanently? | Deforestation
+• What protected area prioritizes strict habitat preservation? | Sanctuary
+• What diversity level counts species variety in a region? | Richness
+• What indicator species signals environmental health? | Bioindicator
+• What restoration effort rebuilds degraded habitats? | Rewilding
+
+Chapter 3: Resistance and Resilience (1000-1700 CE)
+
+• What fortress-based Maratha leader challenged Mughal expansion? | Shivaji
+• What Sikh guru founded the Khalsa in 1699? | Gobind
+• What Vijayanagara ruler expanded southern patronage and trade? | Krishnadevaraya
+• What medieval resistance tactic relied on surprise and terrain? | Guerrilla
+• What community-led conservation ethic inspired Khejarli lore? | Bishnoi
+• What temple-centered civic network anchored south Indian towns? | Nagaram
+• What architectural synthesis blended Persian and Indian motifs? | Indo-Islamic
+• What Bhakti poet-saint rejected caste hierarchies in songs? | Kabir
+• What mystic tradition emphasized devotion and music? | Sufism
+• What maritime powers contested Indian Ocean spice routes? | Europeans
+• What fort system anchored Deccan defense? | Hillforts
+• What oral tradition preserved regional memory across centuries? | Ballads
+• What agrarian tax friction fueled rural uprisings? | Revenue
+• What diplomatic alliance balanced rival regional courts? | Treaties
+• What resilience trait lets societies adapt after shocks? | Continuity
+
+Chapter 4: Governance and Public Policy
+
+• What structured plan guides government action on an issue? | Policy
+• What stage identifies a public problem for action? | Agenda
+• What stage drafts rules, budgets, and programs? | Formulation
+• What stage carries out laws through agencies? | Implementation
+• What stage checks whether outcomes match goals? | Evaluation
+• What bureaucratic body executes day-to-day policy? | Civil
+• What fiscal tool funds roads, schools, and clinics? | Budget
+• What targeting goal directs aid to vulnerable households? | Inclusion
+• What audit checks public spending against rules? | CAG
+• What digital tool reduces leakage in benefit transfers? | DBT
+• What consultative process gathers citizen feedback? | Hearings
+• What ethical standard bars favoritism and bribery? | Probity
+• What decentralization law strengthens rural self-rule? | Panchayati
+• What trade-off weighs short-term relief against debt? | Fiscal
+• What metric tracks literacy and life expectancy together? | HDI
+
+Chapter 5: Managing Your Personal Finances
+
+• What plan matches expected income against expenses? | Budget
+• What portion of income is not spent immediately? | Savings
+• What reserve covers sudden job loss or medical bills? | Emergency
+• What interest calculates solely on original principal? | Simple
+• What interest earns returns on prior interest too? | Compound
+• What contract transfers catastrophic risk for a premium? | Insurance
+• What borrowing cost is charged on loans or cards? | Interest
+• What score reflects repayment history with lenders? | Credit
+• What diversification habit lowers single-asset risk? | Spreading
+• What inflation effect erodes purchasing power over time? | Erosion
+• What account type supports automated monthly deposits? | Recurring
+• What record tracks incoming money and outgoing bills? | Ledger
+• What scam tactic pressures targets into hasty transfers? | Phishing
+• What debt trap stems from rolling unpaid balances? | Compounding
+• What tax-aware habit keeps receipts and filings accurate? | Compliance
+
+Chapter 6: From Ideas to Startups
+
+• What unmet customer problem sparks a venture? | Need
+• What rough test checks demand before full build? | Prototype
+• What lean release gathers early user feedback? | MVP
+• What statement explains who you serve and how? | Pitch
+• What revenue model charges recurring fees? | Subscription
+• What cost stays constant regardless of output volume? | Fixed
+• What cost rises as more units are produced? | Variable
+• What point equals total revenue minus total costs? | Breakeven
+• What legal structure separates personal and firm liability? | Company
+• What intellectual right protects brand names and logos? | Trademark
+• What intellectual right shields novel inventions? | Patent
+• What early backers fund risky launches? | Angels
+• What dilution event trades equity for capital? | Funding
+• What metric tracks monthly cash spent? | Burn
+• What ethics duty covers fair wages and honesty? | Integrity
